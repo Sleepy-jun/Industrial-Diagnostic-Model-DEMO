@@ -41,7 +41,7 @@ Autonomous subsystem-level sensing agents continuously ingest and inspect high-f
 ### 2. Automated Anomaly Detection & Detailed Fault Analysis
 Upon detecting an incipient mechanical deviation, the system triggers an immediate visual alert on the monitoring interface and isolates the specific fault signature. The backend **Multi-Task CNN-Transformer Hybrid Model**, optimized to separate fault-sensitive components from strong background excitation, takes over to classify the anomaly. In the current rotating machinery testbed, it simultaneously diagnoses faults across **Rotor (6 distinct classes)** and **Bearing (8 distinct classes)** components. The LLM then synthesizes these deep-learning predictions and uncertainty indicators into a highly detailed, readable diagnostic report, bridging the gap between raw numerical outputs and actionable engineering insights.
 
-<img width="1230" height="640" alt="2 故障细节展示-1" src="https://github.com/user-attachments/assets/461850ba-2dd5-49e2-97cd-f5691ff831dc" />
+<img width="1230" height="640" alt="2 故障细节展示-1" src="https://github.com/user-attachments/assets/31d2059d-791d-44f3-940f-8d1bbf0bc145" />
 
 
 ### 3. Interactive Cross-Subsystem Status Evaluation
@@ -53,7 +53,7 @@ Through the integrated left-panel UI, operators can request an immediate, high-l
 ### 4. Physics-Constrained Causal Root Cause Traceability
 Going far beyond black-box classification labels, the cross-subsystem causal reasoning agent performs traceable, hallucination-free root-cause inference grounded in physical coupling mechanisms (electrical–thermal–mechanical interactions). By clicking the traceability button, the agent fuses fault indicators and uncertainty estimates over a physics-constrained evidence graph to compute the highest-support causal path for co-occurring states (e.g., an *Inner Race Fault* combined with *Rotor Unbalance*). It infers the underlying physical mechanisms on a high-speed shaft—such as lubrication degradation, fatigue spalling, or installation misalignment—turning neural predictions into transparent, evidence-backed engineering explanations.
 
-<img width="1230" height="640" alt="4 现状溯源-1" src="https://github.com/user-attachments/assets/eed5a95c-8a88-49e2-88da-e8eefc65ac20" />
+<img width="1230" height="640" alt="4 现状溯源-1" src="https://github.com/user-attachments/assets/9454e49b-65cb-4282-a85d-e35210c43e13" />
 
 
 ### 5. Conversational Fault Analysis & Evidence Provenance
